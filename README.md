@@ -4,8 +4,10 @@ This is the source code for a discord bot that scrapes from an archipelago.gg sp
 the [Discord Developer Portal](https://discord.com/developers) to register a bot to use their API. Please use a virtual environment with Python 3.11 or higher.
 
 And make sure the following environment variables are defined (such that `os.environ()` will access these variables)
+ - `ARCHIPELAGO_URL` the join link of the archipelago server (e.g. "https://archipelago.gg:12345"). This variable is unused for now.
  - `BOT_TOKEN` (The unique token assigned to your bot. Can be found in developer portal)
  - `TRACKER_SITE_URL` (The url of the sphere tracker site)
+ - `STATS_SITE_URL` (The url of the multiworld tracker site)
 
 Deploy the bot to a platform of your choosing and have fun! ***Please note that the bot does not currently support tracking of multiple games nor does it support
 being in multiple servers at this time.***
